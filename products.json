@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "leao-do-sport-3d38",
+   "image": "images/leao-do-sport-3d38.jpg",
+   "name": "Leão do Sport",
+   "price": 109.9,
+   "category": "Futebol",
+   "description": "",
+   "details": {
+    "material": "",
+    "size": "15cm",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "porta-terco-com-led-ywpq",
    "image": "images/porta-terco-com-led-ywpq.jpg",
    "name": "Porta Terço com Led",
