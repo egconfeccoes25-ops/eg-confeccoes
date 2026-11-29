@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "dead-pool-6maf",
+   "image": "images/dead-pool-6maf.jpg",
+   "name": "Dead Pool",
+   "price": 64.5,
+   "category": "Geek",
+   "description": "",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "hulk-5gqr",
    "image": "images/hulk-5gqr.jpg",
    "name": "Hulk",
