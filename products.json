@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "goku-7v16",
+   "image": "images/goku-7v16.jpg",
+   "name": "Goku",
+   "price": 59.9,
+   "category": "Geek",
+   "description": "",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "dead-pool-6maf",
    "image": "images/dead-pool-6maf.jpg",
    "name": "Dead Pool",
