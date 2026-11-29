@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "porta-terco-com-led-ywpq",
+   "image": "images/porta-terco-com-led-ywpq.jpg",
+   "name": "Porta Terço com Led",
+   "price": 32.8,
+   "category": "Religioso",
+   "description": "Porta terço com suporte mais vela led",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "porta-terco-com-detalhes-dourado-wzf9",
    "image": "images/porta-terco-com-detalhes-dourado-wzf9.jpg",
    "name": "Porta Terço com detalhes dourado",
