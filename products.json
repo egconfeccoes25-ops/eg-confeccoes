@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "unicornio-e594",
+   "image": "images/unicornio-e594.jpg",
+   "name": "Unicórnio",
+   "price": 29.9,
+   "category": "Decoração",
+   "description": "",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "goku-7v16",
    "image": "images/goku-7v16.jpg",
    "name": "Goku",
