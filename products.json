@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "porta-terco-com-detalhes-dourado-wzf9",
+   "image": "images/porta-terco-com-detalhes-dourado-wzf9.jpg",
+   "name": "Porta Terço com detalhes dourado",
+   "price": 24.9,
+   "category": "Religioso",
+   "description": "",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "porta-joias-de-concha-v1ax",
    "image": "images/porta-joias-de-concha-v1ax.jpg",
    "name": "Porta Joias de Concha",
