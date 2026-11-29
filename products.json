@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "hulk-5gqr",
+   "image": "images/hulk-5gqr.jpg",
+   "name": "Hulk",
+   "price": 59.9,
+   "category": "Geek",
+   "description": "",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "leao-do-sport-3d38",
    "image": "images/leao-do-sport-3d38.jpg",
    "name": "Leão do Sport",
