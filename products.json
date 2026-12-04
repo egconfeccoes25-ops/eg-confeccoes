@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "luminaria-natal-7ejw",
+   "image": "images/luminaria-natal-7ejw.jpg",
+   "name": "Luminária Natal",
+   "price": 34.9,
+   "category": "Natal",
+   "description": "🎄✨ A magia do Natal em cada detalhe!\n\nUma luminária cheia de encanto, com uma linda vila natalina em alto-relevo e uma iluminação quentinha para deixar seu lar ainda mais acolhedor.\n\n🎁 Um presente especial para iluminar momentos e eternizar a magia do Natal!",
+   "details": {
+    "material": "",
+    "size": "12cm altura",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "unicornio-e594",
    "image": "images/unicornio-e594.jpg",
    "name": "Unicórnio",
