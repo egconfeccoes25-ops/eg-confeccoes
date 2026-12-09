@@ -6,6 +6,21 @@
  },
  "products": [
   {
+   "id": "kit-8-mini-jesus-estante-com-qrcode-vywe",
+   "image": "images/kit-8-mini-jesus-estante-com-qrcode-vywe.jpg",
+   "name": "Kit 8 - Mini Jesus + Estante com QRcode",
+   "price": 109.95,
+   "category": "Religioso",
+   "description": "Mini jesus + cadeira de balanço + bandeja + estante + 27 livros com qrcode que vai direto para os versículos da Bíblia ✨️",
+   "details": {
+    "material": "",
+    "size": "",
+    "colors": ""
+   },
+   "available": true,
+   "featured": false
+  },
+  {
    "id": "luminaria-natal-7ejw",
    "image": "images/luminaria-natal-7ejw.jpg",
    "name": "Luminária Natal",
